@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: ai_mail.main with argument",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "ai_mail.main",
+            "args": ["./tests/test_data/test_mail_5.eml"],
+            "console": "integratedTerminal"
+        }
+    ]
+}

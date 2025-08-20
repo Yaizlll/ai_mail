@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai_mail"
+version = "0.1.0"
+description = "Un parser .eml/.msg pour structurer l'historique des e-mails"
+authors = [
+  { name="Antoine Brias", email="antoinebriasfreelance@gmail.com" }
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "pandas>=1.0.0",
+  "openpyxl>=3.0.0",
+  "extract-msg>=0.28.0",
+  "python-dateutil>=2.8.0",
+  "beautifulsoup4>=4.13.4",
+  "reportlab>=4.4.2"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+  "build",
+  "nuitka"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/diotsiaci/ai_mail"
+
+[tool.setuptools]
+packages = ["ai_mail"]
+
+[project.scripts]
+ai-mail = "ai_mail.main:main"
+
